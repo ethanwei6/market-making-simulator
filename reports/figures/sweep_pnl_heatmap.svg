@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="526" viewBox="0 0 920 526">
+<rect width="920" height="526" fill="#f6f7f3"/>
+<text x="54.00" y="36.00" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" text-anchor="start">Spread vs Informed Flow</text>
+<rect x="36" y="38" width="848" height="458" rx="8" fill="#ffffff" stroke="#d7ddd2"/>
+<text x="54.00" y="60.00" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="start">Mean total PnL by spread and informed flow</text>
+<text x="138.00" y="153.88" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="end">0.40</text>
+<rect x="150.00" y="106.00" width="179.00" height="84.00" fill="#7fb69e" stroke="#ffffff" stroke-width="2"/>
+<text x="239.50" y="153.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">11.0</text>
+<rect x="329.00" y="106.00" width="179.00" height="84.00" fill="#68a88d" stroke="#ffffff" stroke-width="2"/>
+<text x="418.50" y="153.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">20.7</text>
+<rect x="508.00" y="106.00" width="179.00" height="84.00" fill="#4e9979" stroke="#ffffff" stroke-width="2"/>
+<text x="597.50" y="153.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">32.0</text>
+<rect x="687.00" y="106.00" width="179.00" height="84.00" fill="#449372" stroke="#ffffff" stroke-width="2"/>
+<text x="776.50" y="153.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">36.1</text>
+<text x="138.00" y="237.88" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="end">0.25</text>
+<rect x="150.00" y="190.00" width="179.00" height="84.00" fill="#6caa90" stroke="#ffffff" stroke-width="2"/>
+<text x="239.50" y="237.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">19.2</text>
+<rect x="329.00" y="190.00" width="179.00" height="84.00" fill="#4b9777" stroke="#ffffff" stroke-width="2"/>
+<text x="418.50" y="237.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">33.2</text>
+<rect x="508.00" y="190.00" width="179.00" height="84.00" fill="#2a845e" stroke="#ffffff" stroke-width="2"/>
+<text x="597.50" y="237.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">47.2</text>
+<rect x="687.00" y="190.00" width="179.00" height="84.00" fill="#2b845f" stroke="#ffffff" stroke-width="2"/>
+<text x="776.50" y="237.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">46.8</text>
+<text x="138.00" y="321.88" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="end">0.10</text>
+<rect x="150.00" y="274.00" width="179.00" height="84.00" fill="#5ea285" stroke="#ffffff" stroke-width="2"/>
+<text x="239.50" y="321.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">25.2</text>
+<rect x="329.00" y="274.00" width="179.00" height="84.00" fill="#489574" stroke="#ffffff" stroke-width="2"/>
+<text x="418.50" y="321.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">34.7</text>
+<rect x="508.00" y="274.00" width="179.00" height="84.00" fill="#2a845e" stroke="#ffffff" stroke-width="2"/>
+<text x="597.50" y="321.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">47.3</text>
+<rect x="687.00" y="274.00" width="179.00" height="84.00" fill="#227f58" stroke="#ffffff" stroke-width="2"/>
+<text x="776.50" y="321.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">50.7</text>
+<text x="138.00" y="405.88" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="end">0.00</text>
+<rect x="150.00" y="358.00" width="179.00" height="84.00" fill="#559d7f" stroke="#ffffff" stroke-width="2"/>
+<text x="239.50" y="405.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">28.8</text>
+<rect x="329.00" y="358.00" width="179.00" height="84.00" fill="#449372" stroke="#ffffff" stroke-width="2"/>
+<text x="418.50" y="405.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">36.2</text>
+<rect x="508.00" y="358.00" width="179.00" height="84.00" fill="#227f58" stroke="#ffffff" stroke-width="2"/>
+<text x="597.50" y="405.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">50.6</text>
+<rect x="687.00" y="358.00" width="179.00" height="84.00" fill="#16784f" stroke="#ffffff" stroke-width="2"/>
+<text x="776.50" y="405.04" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle">55.9</text>
+<text x="239.50" y="474.00" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">0.01</text>
+<text x="418.50" y="474.00" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">0.03</text>
+<text x="597.50" y="474.00" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">0.06</text>
+<text x="776.50" y="474.00" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="middle">0.10</text>
+<text x="54.00" y="98.00" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">prob informed</text>
+<text x="150.00" y="486.00" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">base half spread</text>
+</svg>

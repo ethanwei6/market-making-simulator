@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="426" viewBox="0 0 900 426">
+<rect width="900" height="426" fill="#f6f7f3"/>
+<text x="54.00" y="36.00" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800" text-anchor="start">PnL Decomposition</text>
+<rect x="36" y="38" width="828" height="358" rx="8" fill="#ffffff" stroke="#d7ddd2"/>
+<text x="54.00" y="60.00" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="start">PnL attribution diagnostics</text>
+<rect x="54" y="102" width="792" height="260" fill="none" stroke="#d7ddd2"/>
+<line x1="113.35" y1="102" x2="113.35" y2="362" stroke="#1f2420" stroke-width="1"/>
+<text x="54.00" y="131.12" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">Total PnL</text>
+<rect x="113.35" y="113.44" width="667.39" height="23.92" rx="3" fill="#1f2420" opacity="0.88"/>
+<text x="786.74" y="132.16" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">132.83</text>
+<text x="54.00" y="183.12" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">Spread capture</text>
+<rect x="113.35" y="165.44" width="673.99" height="23.92" rx="3" fill="#16784f" opacity="0.88"/>
+<text x="793.34" y="184.16" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">134.14</text>
+<text x="54.00" y="235.12" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">Inventory PnL</text>
+<rect x="111.48" y="217.44" width="1.87" height="23.92" rx="3" fill="#286a9c" opacity="0.88"/>
+<text x="105.48" y="236.16" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="end">-0.37</text>
+<text x="54.00" y="287.12" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">Residual</text>
+<rect x="108.62" y="269.44" width="4.73" height="23.92" rx="3" fill="#a76514" opacity="0.88"/>
+<text x="102.62" y="288.16" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="end">-0.94</text>
+<text x="54.00" y="339.12" fill="#667166" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">Adverse selection</text>
+<rect x="113.35" y="321.44" width="678.03" height="23.92" rx="3" fill="#b53632" opacity="0.88"/>
+<text x="797.38" y="340.16" fill="#1f2420" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="500" text-anchor="start">134.94</text>
+</svg>

@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Market Maker Lab</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div>
+            <p class="eyebrow">Market making simulator</p>
+            <h1>Market Maker Lab</h1>
+          </div>
+        </div>
+
+        <section class="status-strip" aria-label="Live status">
+          <div>
+            <span>Step</span>
+            <strong id="metricStep">0</strong>
+          </div>
+          <div>
+            <span>PnL</span>
+            <strong id="metricPnl">$0.00</strong>
+          </div>
+          <div>
+            <span>Inventory</span>
+            <strong id="metricInventory">0</strong>
+          </div>
+          <div>
+            <span>Fill rate</span>
+            <strong id="metricFillRate">0.0%</strong>
+          </div>
+        </section>
+      </header>
+
+      <main class="dashboard-grid">
+        <aside class="control-panel" aria-label="Simulation controls">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Scenario</p>
+              <h2>Environment</h2>
+            </div>
+            <button class="secondary-button" id="resetButton" type="button">Reset</button>
+          </div>
+
+          <label class="field">
+            <span>Preset</span>
+            <select id="presetSelect">
+              <option value="baseline">Random flow baseline</option>
+              <option value="inventory">Inventory stress</option>
+              <option value="adverse">Latency and informed flow</option>
+              <option value="defensive">Defensive widening</option>
+            </select>
+          </label>
+
+          <div class="button-row">
+            <button class="primary-button" id="playButton" type="button">Run</button>
+            <button class="secondary-button" id="stepButton" type="button">Step</button>
+            <button class="secondary-button" id="burstButton" type="button">+250</button>
+          </div>
+
+          <section class="slider-stack" id="controls"></section>
+
+          <section class="risk-box" aria-label="Risk controls">
+            <div>
+              <span>Bid active</span>
+              <strong id="bidState">Yes</strong>
+            </div>
+            <div>
+              <span>Ask active</span>
+              <strong id="askState">Yes</strong>
+            </div>
+            <div>
+              <span>Risk state</span>
+              <strong id="riskState">Trading</strong>
+            </div>
+          </section>
+        </aside>
+
+        <section class="main-panel" aria-label="Live simulation">
+          <section class="market-strip" aria-label="Current market">
+            <div>
+              <span>Fair value</span>
+              <strong id="liveFairValue">100.00</strong>
+            </div>
+            <div>
+              <span>Estimate</span>
+              <strong id="liveEstimate">100.00</strong>
+            </div>
+            <div>
+              <span>Bid</span>
+              <strong id="liveBid">99.97</strong>
+            </div>
+            <div>
+              <span>Ask</span>
+              <strong id="liveAsk">100.03</strong>
+            </div>
+            <div>
+              <span>Half spread</span>
+              <strong id="liveHalfSpread">0.030</strong>
+            </div>
+            <div>
+              <span>Skew</span>
+              <strong id="liveSkew">0.000</strong>
+            </div>
+          </section>
+
+          <section class="chart-stack">
+            <article class="chart-panel">
+              <div class="chart-heading">
+                <div>
+                  <p class="eyebrow">Quotes vs value</p>
+                  <h2>Price path</h2>
+                </div>
+                <div class="legend">
+                  <span><i class="legend-ink"></i>Fair</span>
+                  <span><i class="legend-blue"></i>Estimate</span>
+                  <span><i class="legend-green"></i>Bid</span>
+                  <span><i class="legend-red"></i>Ask</span>
+                </div>
+              </div>
+              <svg id="priceChart" role="img" aria-label="Price chart"></svg>
+            </article>
+
+            <div class="split-panels">
+              <article class="chart-panel">
+                <div class="chart-heading">
+                  <div>
+                    <p class="eyebrow">Position</p>
+                    <h2>Inventory</h2>
+                  </div>
+                  <strong id="inventoryRiskLabel">0 / 20</strong>
+                </div>
+                <svg id="inventoryChart" role="img" aria-label="Inventory chart"></svg>
+              </article>
+
+              <article class="chart-panel">
+                <div class="chart-heading">
+                  <div>
+                    <p class="eyebrow">Accounting</p>
+                    <h2>PnL and drawdown</h2>
+                  </div>
+                  <strong id="drawdownLabel">$0.00</strong>
+                </div>
+                <svg id="pnlChart" role="img" aria-label="PnL chart"></svg>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <aside class="learning-panel" aria-label="Learning panel">
+          <section class="explain-box">
+            <p class="eyebrow">What just happened</p>
+            <h2 id="eventTitle">Ready</h2>
+            <p id="eventText">The market maker is waiting for the first order.</p>
+          </section>
+
+          <section class="score-grid" aria-label="PnL attribution">
+            <div>
+              <span>Spread capture</span>
+              <strong id="spreadCapture">$0.00</strong>
+            </div>
+            <div>
+              <span>Inventory PnL</span>
+              <strong id="inventoryPnl">$0.00</strong>
+            </div>
+            <div>
+              <span>Adverse selection</span>
+              <strong id="adverseSelection">$0.00</strong>
+            </div>
+            <div>
+              <span>Trades</span>
+              <strong id="tradeCount">0</strong>
+            </div>
+          </section>
+
+          <section class="explain-box">
+            <p class="eyebrow">Why quotes moved</p>
+            <ul class="insight-list" id="insightList"></ul>
+          </section>
+
+          <section class="tape-panel">
+            <div class="chart-heading">
+              <div>
+                <p class="eyebrow">Tape</p>
+                <h2>Recent orders</h2>
+              </div>
+            </div>
+            <div class="trade-tape" id="tradeTape"></div>
+          </section>
+
+          <section class="explain-box compact">
+            <p class="eyebrow">Real world translation</p>
+            <p id="realWorldText">
+              In a real limit order book, stale quotes get picked off by faster or better-informed
+              traders. This model strips away queue mechanics so the inventory and adverse-selection
+              tradeoff is visible.
+            </p>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script src="./simulator.js"></script>
+  </body>
+</html>
+
